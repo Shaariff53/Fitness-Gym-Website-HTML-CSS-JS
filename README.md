@@ -21,8 +21,8 @@ A multi-page website for a fictional gym, built with plain HTML, CSS and a littl
 There is nothing to install or build.
 
 ```bash
-git clone https://github.com/Shaariff53/FitnessPro-GymWebsite.git
-cd FitnessPro-GymWebsite
+git clone https://github.com/Shaariff53/Fitness-Gym-Website-HTML-CSS-JS.git
+cd Fitness-Gym-Website-HTML-CSS-JS
 python3 -m http.server 8000
 ```
 
