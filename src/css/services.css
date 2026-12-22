@@ -24,7 +24,7 @@ body {
 .section__header {
     font-size: 36px;
     text-align: center;
-    color: #500082;
+    color: #b98cff;
     margin-bottom: 10px;
 }
 
@@ -68,7 +68,7 @@ body {
 
 .price__card__content h3 {
     font-size: 28px;
-    color: #500082;
+    color: #b98cff;
     margin-bottom: 20px;
 }
 
@@ -79,7 +79,7 @@ body {
 }
 
 .price__card__content i {
-    color: #500082;
+    color: #b98cff;
     margin-right: 10px;
 }
 
@@ -116,7 +116,7 @@ body {
     text-align: center;
     font-size: 2rem;
     margin-bottom: 20px;
-    color: #500082;
+    color: #b98cff;
 }
 
 /* Services Description */
@@ -153,7 +153,7 @@ body {
 /* Service Title */
 .service-title {
     font-size: 1.25rem;
-    color: #500082;
+    color: #b98cff;
     margin-bottom: 15px;
 }
 

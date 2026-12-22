@@ -34,7 +34,7 @@ body {
 
 .head-title {
     font-size: 2.5rem;  /* Increased size */
-    color: #500082;
+    color: #b98cff;
     margin-bottom: 20px;
     text-align: center;  /* Centered */
 }
@@ -169,7 +169,7 @@ iframe {
 }
 /* Additional Purple Accents */
 .head-title {
-    color: #500082;
+    color: #b98cff;
 }
 
 .form_elements {
