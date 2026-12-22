@@ -15,7 +15,7 @@ body {
 
 h1 {
     font-size: 2.5rem;
-    color: #500082; /* Purple color */
+    color: #b98cff;
     margin-bottom: 30px;
     text-align: center;
     letter-spacing: 1px;
@@ -42,6 +42,7 @@ label {
 }
 
 input[type="number"] {
+    box-sizing: border-box;
     background-color: #444;
     color: #fff;
     border: 1px solid #500082;
